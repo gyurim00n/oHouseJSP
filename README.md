@@ -173,7 +173,7 @@ ohouse/
 
 ## 📎 Repository
 
-- **GitHub:** https://github.com/hohun21/ohouse
+- **GitHub:** https://github.com/gyurim00n/oHouseJSP
 
 ---
 
